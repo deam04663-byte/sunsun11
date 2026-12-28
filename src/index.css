@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "IBM Plex Sans Thai", system-ui, -apple-system, sans-serif;
+  --font-display: "Cormorant Garamond", "IBM Plex Sans Thai", Georgia, serif;
+
+  --color-snow: #FFFFFF;
+  --color-canvas: #FAF8F4;
+  --color-cream: #F3EDE3;
+  --color-cream-dark: #E6DDD0;
+  --color-espresso: #2E221B;
+  --color-cocoa: #5C4033;
+  --color-cocoa-light: #7B5B4A;
+  --color-taupe: #6E5E54;
+  --color-frost: #EBF3F8;
+  --color-frost-border: #C9DDE9;
+  --color-sky-winter: #4A7B9D;
+  --color-sky-dark: #38617D;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: var(--color-espresso);
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  button,
+  a,
+  input,
+  select,
+  textarea {
+    outline-color: var(--color-sky-winter);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
